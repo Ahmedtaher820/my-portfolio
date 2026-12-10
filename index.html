@@ -320,13 +320,31 @@
                         <p><span>001</span></p>
                     </div>
                     <div class="slide-text">
+                        <h4><span>Nexa Store</span></h4>
+                    </div>
+                    <div class="slide-img" onclick="modalOpen('nexa-modal')"></div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="slide-number">
+                        <p><span>002</span></p>
+                    </div>
+                    <div class="slide-text">
+                        <h4><span>Restaurant SaaS</span></h4>
+                    </div>
+                    <div class="slide-img" onclick="modalOpen('restaurant-modal')"></div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="slide-number">
+                        <p><span>003</span></p>
+                    </div>
+                    <div class="slide-text">
                         <h4><span>CarCare</span></h4>
                     </div>
                     <div class="slide-img" onclick="modalOpen('carcare-modal')"></div>
                 </div>
                 <div class="swiper-slide">
                     <div class="slide-number">
-                        <p><span>002</span></p>
+                        <p><span>004</span></p>
                     </div>
                     <div class="slide-text">
                         <h4><span>Market</span></h4>
@@ -335,7 +353,7 @@
                 </div>
                 <div class="swiper-slide">
                     <div class="slide-number">
-                        <p><span>003</span></p>
+                        <p><span>005</span></p>
                     </div>
                     <div class="slide-text">
                         <h4><span>To To List</span></h4>
@@ -344,7 +362,7 @@
                 </div>
                 <div class="swiper-slide">
                     <div class="slide-number">
-                        <p><span>004</span></p>
+                        <p><span>006</span></p>
                     </div>
                     <div class="slide-text">
                         <h4><span>Music Player</span></h4>
@@ -353,7 +371,7 @@
                 </div>
                 <div class="swiper-slide">
                     <div class="slide-number">
-                        <p><span>005</span></p>
+                        <p><span>007</span></p>
                     </div>
                     <div class="slide-text">
                         <h4><span>Portfolio</span></h4>
@@ -362,7 +380,7 @@
                 </div>
                 <div class="swiper-slide">
                     <div class="slide-number">
-                        <p><span>006</span></p>
+                        <p><span>008</span></p>
                     </div>
                     <div class="slide-text">
                         <h4><span>Yoga</span></h4>
@@ -374,7 +392,7 @@
 
                 <div class="swiper-slide">
                     <div class="slide-number">
-                        <p><span>007</span></p>
+                        <p><span>009</span></p>
                     </div>
                     <div class="slide-text">
                         <h4><span>Helpz</span></h4>
@@ -463,6 +481,128 @@
     <!-- <div class="err">Please fill in all require fields</div> -->
     
     
+    <div class="modal flex-column gap-5 nexa-modal">
+        <div class="container">
+            <div class="row d-flex align-items-center">
+                <div class="col-md-6 d-none d-md-block">
+                    <div class="owl-carousel owl-theme" id="owl-carousel">
+                        <div class="item">
+                            <img src="img/nexa-home.PNG" alt="">
+                        </div>
+                        <div class="item">
+                            <img src="img/nexa-shop.PNG" alt="">
+                        </div>
+                        <div class="item">
+                            <img src="img/nexa-product.PNG" alt="">
+                        </div>
+                        <div class="item">
+                            <img src="img/nexa-checkout.PNG" alt="">
+                        </div>
+                        <div class="item">
+                            <img src="img/nexa-admin.PNG" alt="">
+                        </div>
+                        <div class="item">
+                            <img src="img/nexa-rtl.PNG" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-5">
+                    <div class="project-heading d-none d-md-block">
+                        <h2>Project information</h2>
+                    </div>
+                    <ul class="list-unstyled">
+                        <li class=" align-items-center gap-1 d-none d-md-flex">
+                            <h5>Category:</h5>
+                            <h6>Web application</h6>
+                        </li>
+                        <li class="d-flex align-items-center gap-1">
+                            <h5>Client:</h5>
+                            <h6>Full-Stack E-Commerce</h6>
+                        </li>
+                    </ul>
+                    <h6>GITHUB URL:</h6>
+                    <a href="https://github.com/Ahmedtaher820/Ecommerce-Nexa-Store-Nuxt" 
+                    target="_blank">https://github.com/Ahmedtaher820/Ecommerce-Nexa-Store-Nuxt</a>
+                    <h6 class="mt-4">Tools:</h6>
+                    <ul class="list-unstyled tools">
+                        <li>Nuxt 3</li>
+                        <li>Vue 3</li>
+                        <li>TypeScript</li>
+                        <li>Pinia</li>
+                        <li>Tailwind CSS</li>
+                        <li>Drizzle / SQLite</li>
+                        <li>Zod</li>
+                        <li>EN / AR RTL</li>
+                        <li>Vitest / Playwright</li>
+                        <li>RBAC Admin Dashboard</li>
+                    </ul>
+                </div>
+            </div>
+            
+        </div>
+        <i class="bi bi-x" onclick="modalClose('nexa-modal')"></i>
+    </div>
+    <div class="modal flex-column gap-5 restaurant-modal">
+        <div class="container">
+            <div class="row d-flex align-items-center">
+                <div class="col-md-6 d-none d-md-block">
+                    <div class="owl-carousel owl-theme" id="owl-carousel">
+                        <div class="item">
+                            <img src="img/restaurant-menu-qr.PNG" alt="">
+                        </div>
+                        <div class="item">
+                            <img src="img/restaurant-menu.PNG" alt="">
+                        </div>
+                        <div class="item">
+                            <img src="img/restaurant-tracking.PNG" alt="">
+                        </div>
+                        <div class="item">
+                            <img src="img/restaurant-admin.PNG" alt="">
+                        </div>
+                        <div class="item">
+                            <img src="img/restaurant-orders.PNG" alt="">
+                        </div>
+                        <div class="item">
+                            <img src="img/restaurant-superadmin.PNG" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-5">
+                    <div class="project-heading d-none d-md-block">
+                        <h2>Project information</h2>
+                    </div>
+                    <ul class="list-unstyled">
+                        <li class=" align-items-center gap-1 d-none d-md-flex">
+                            <h5>Category:</h5>
+                            <h6>Web application</h6>
+                        </li>
+                        <li class="d-flex align-items-center gap-1">
+                            <h5>Client:</h5>
+                            <h6>Multi-Tenant QR Ordering Platform</h6>
+                        </li>
+                    </ul>
+                    <h6>GITHUB URL:</h6>
+                    <a href="https://github.com/Ahmedtaher820/restaurant-saas" 
+                    target="_blank">https://github.com/Ahmedtaher820/restaurant-saas</a>
+                    <h6 class="mt-4">Tools:</h6>
+                    <ul class="list-unstyled tools">
+                        <li>Next.js</li>
+                        <li>NestJS</li>
+                        <li>TypeScript</li>
+                        <li>Prisma / PostgreSQL</li>
+                        <li>pnpm Monorepo</li>
+                        <li>Socket.IO Realtime</li>
+                        <li>EN / AR RTL</li>
+                        <li>Super Admin Plans</li>
+                        <li>Feature Flags</li>
+                        <li>Responsive Design</li>
+                    </ul>
+                </div>
+            </div>
+            
+        </div>
+        <i class="bi bi-x" onclick="modalClose('restaurant-modal')"></i>
+    </div>
     <div class="modal flex-column gap-5 carcare-modal">
         <div class="container">
             <div class="row d-flex align-items-center">

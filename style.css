@@ -338,25 +338,31 @@ color: #1d1d1d;
     transition-delay: .1s;
 }
 .swiper-slide:nth-child(1) .slide-img{
-    background-image: url("img/caracre.PNG");
+    background-image: url("img/nexa-home.PNG");
 }
 .swiper-slide:nth-child(2) .slide-img{
-    background-image: url("img/emarket-1.PNG");
+    background-image: url("img/restaurant-menu-qr.PNG");
 }
 .swiper-slide:nth-child(3) .slide-img{
+    background-image: url("img/caracre.PNG");
+}
+.swiper-slide:nth-child(4) .slide-img{
+    background-image: url("img/emarket-1.PNG");
+}
+.swiper-slide:nth-child(5) .slide-img{
     background-image: url("img/todo-list.jpg");
 }
 
-.swiper-slide:nth-child(4) .slide-img{
+.swiper-slide:nth-child(6) .slide-img{
     background-image: url("img/music-player.jpg");
 }
-.swiper-slide:nth-child(5) .slide-img{
+.swiper-slide:nth-child(7) .slide-img{
     background-image: url("img//portoflio-trainging-5.PNG");
 }
-.swiper-slide:nth-child(6) .slide-img{
+.swiper-slide:nth-child(8) .slide-img{
     background-image: url("img/yoga.PNG");
 }
-.swiper-slide:nth-child(7) .slide-img{
+.swiper-slide:nth-child(9) .slide-img{
     background-image: url("img/helpz3.PNG");
 }
 .slide-img{
